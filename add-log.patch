@@ -1,0 +1,12 @@
+diff --git a/node_modules/.pnpm-config/@pnpm/plugin-better-defaults/pnpmfile.cjs b/node_modules/.pnpm-config/@pnpm/plugin-better-defaults/pnpmfile-after.cjs
+index a4a0732..d0ef4e7 100644
+--- a/node_modules/.pnpm-config/@pnpm/plugin-better-defaults/pnpmfile.cjs
++++ b/node_modules/.pnpm-config/@pnpm/plugin-better-defaults/pnpmfile-after.cjs
+@@ -11,6 +11,7 @@ var require_pnpmfile = __commonJS({
+     module2.exports = {
+       hooks: {
+         updateConfig: (config) => {
++	  console.log('plugin-better-defaults pnpmfile updateConfig');
+           const loaderPath = path.resolve(__dirname, "esm_loader.mjs");
+           const loaderUrl = pathToFileURL(loaderPath).href;
+           const baseUrl = pathToFileURL(path.resolve("./")).href;
